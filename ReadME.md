@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OliseNS)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olisemekanmarkwe@gmail.com)
 
-<img src="assets/fluid.gif" alt="Fluid simulation: swirling violet, cyan and magenta ink flowing across a wide banner" width="100%"/>
+<img src="assets/fluid.gif" alt="Fluid simulation: swirling blood-red ink flowing across a wide banner" width="100%"/>
 
 I build full-stack products and ML systems — React/TypeScript frontends, FastAPI backends, computer vision, and self-hosted LLMs.
 
