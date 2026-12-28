@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OliseNS)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olisemekanmarkwe@gmail.com)
 
-<img src="assets/blob.gif" alt="Animated gradient blob morphing, absorbing orbiting droplets" width="300"/>
+<img src="assets/fluid.gif" alt="Fluid simulation: swirling violet, cyan and magenta ink flowing across a wide banner" width="100%"/>
 
 I build full-stack products and ML systems — React/TypeScript frontends, FastAPI backends, computer vision, and self-hosted LLMs.
 
@@ -58,6 +58,6 @@ I build full-stack products and ML systems — React/TypeScript frontends, FastA
 
 *Open to AI/ML and full-stack engineering roles.*
 
-**[olisemeka.dev](https://olisemeka.dev) · [Resume](https://olisemeka.dev/assets/home/Resume.pdf)**
+**[olisemeka.dev](https://olisemeka.dev) · [Resume](https://olisemeka.dev/resume/)**
 
 </div>
