@@ -9,11 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OliseNS)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olisemekanmarkwe@gmail.com)
 
-<img src="assets/typing.gif" alt="Typing animation: I build products people use every day — I turn ML models into production systems — 3x hackathon winner — Open to AI/ML and full-stack roles" width="100%"/>
-
-I build full-stack products and ML systems — React/TypeScript frontends, FastAPI backends, computer vision, and self-hosted LLMs.
-
-*3x hackathon winner · Solo 1st Place @ NexusLA DevDays*
+<img src="assets/typing.gif" alt="Typing animation: Open to AI/ML and full-stack roles — I build full-stack apps with React, TypeScript and FastAPI — I work on computer vision and LLM systems — 3x hackathon winner, solo 1st at NexusLA DevDays" width="100%"/>
 
 </div>
 
