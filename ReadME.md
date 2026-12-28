@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OliseNS)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olisemekanmarkwe@gmail.com)
 
-<img src="assets/typing.gif" alt="Typing animation: Open to AI/ML and full-stack roles — I build full-stack apps with React, TypeScript and FastAPI — I work on computer vision and LLM systems — 3x hackathon winner, solo 1st at NexusLA DevDays" width="100%"/>
+<img src="assets/typing.gif?v=2" alt="Typing animation: Open to AI/ML and full-stack roles — I build full-stack apps with React, TypeScript and FastAPI — I work on computer vision and LLM systems — 3x hackathon winner, solo 1st at NexusLA DevDays" width="100%"/>
 
 </div>
 
