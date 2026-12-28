@@ -34,12 +34,13 @@ I build full-stack products and ML systems — React/TypeScript frontends, FastA
 
 ## Selected work
 
+- [**MadReadr**](https://www.madreadr.com/) — offline-first reader + AI audiobooks, spoiler-safe Ask Hoot
 - [**CoCreate**](https://cocreate.sh) — multiplayer workspace for people and their AI companions
+- [**Inferno Fire & Smoke**](https://olisemeka.dev/projects/inferno) — fine-tuned fire/smoke detection for edge inference
 - [**PragBase**](https://pragbase.app) — RAG assistant with embeddable widget · FastAPI, React, Supabase
 - [**Paokinator**](https://paokinator.olisemeka.dev) — probabilistic guessing game over 260k+ datapoints
-- [**NestScope**](https://olisemeka.dev) — bird/nest detection in drone imagery · YOLO, Hugging Face
+- [**huh**](https://github.com/OliseNS/huh) — open-source terminal assistant for quick questions · Rust
 - [**Bayou Analytica**](https://olisemeka.dev) — ML policy platform for Louisiana education · NexusLA DevDays, solo 1st
-- [**huh**](https://github.com/OliseNS/huh) — terminal assistant for quick questions · Rust
 
 ## Experience
 
